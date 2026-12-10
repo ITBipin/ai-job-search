@@ -1,0 +1,33 @@
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">AJ</div>
+      <div>
+        <div class="brand-title">AI Job Search</div>
+        <div class="brand-sub">.NET 11 + Angular 21</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/tracker" routerLinkActive="active">Pipeline & Tracker</a>
+      <a routerLink="/jobs" routerLinkActive="active">Scrape & Rank</a>
+      <a routerLink="/apply" routerLinkActive="active">Apply Studio</a>
+      <a routerLink="/interview-upskill" routerLinkActive="active">Interview & Upskill</a>
+      <a routerLink="/salary" routerLinkActive="active">Salary Benchmarks</a>
+      <a routerLink="/profile" routerLinkActive="active">Profile & Docs</a>
+      <a routerLink="/settings" routerLinkActive="active">Settings</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span class="badge ok">Mode: {{ providerBadge() }}</span>
+      <button class="btn sm" (click)="toggleTheme()">
+        {{ dark() ? 'Light Theme' : 'Dark Theme' }}
+      </button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>

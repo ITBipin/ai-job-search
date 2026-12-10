@@ -1,0 +1,9 @@
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+appsettings.Local.json
+web/node_modules/
+web/dist/
+web/.angular/

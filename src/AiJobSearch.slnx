@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AiJobSearch.Api/AiJobSearch.Api.csproj" />
+  <Project Path="AiJobSearch.Core/AiJobSearch.Core.csproj" />
+  <Project Path="AiJobSearch.Tests/AiJobSearch.Tests.csproj" />
+</Solution>
